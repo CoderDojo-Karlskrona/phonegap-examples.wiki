@@ -1,6 +1,4 @@
-Welcome to the phonegap-examples wiki!
-
-
+Här finner du svaren till uppgifterna
 
 ### Skapa en ny todo 
 ```javascript
